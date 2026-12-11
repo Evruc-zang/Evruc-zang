@@ -18,6 +18,8 @@
   <img src="assets/travel-footprints.svg" width="100%" alt="A dark world map on the Natural Earth projection with six countries and regions lit up.">
 </p>
 
+<p align="center"><sub>Country/Region: 6 · Light up the world: 18.3% · Updated in December 2026</sub></p>
+
 ---
 
 ## 👤 About Me
