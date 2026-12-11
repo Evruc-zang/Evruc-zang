@@ -2,11 +2,9 @@
 
 # Hi, I'm Ziming Zang 👋
 
-**Travel journal keeper · Occasional LaTeX user**
+**Statistical Genetics · Quantitative Biology**
 
-*Mapping places, keeping memories.*
-
-<code>Travel &nbsp;·&nbsp; Code &nbsp;·&nbsp; Notes</code>
+*Travel Blogger · Unadmitted Architecture Aspirant*
 
 </div>
 
