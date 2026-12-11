@@ -15,10 +15,8 @@
 ## 🌍 Travel Footprints
 
 <p align="center">
-  <img src="assets/travel-map.svg" width="100%" alt="A dark world map on the Natural Earth projection. China is lit as home; Thailand 2016, Russia 2024, and Singapore, Malaysia and Brunei 2026 are also lit.">
+  <img src="assets/travel-footprints.svg" width="100%" alt="A dark world map on the Natural Earth projection with six countries and regions lit up.">
 </p>
-
-<p align="center"><sub>China is home · Thailand 2016 · Russia 2024 · Singapore, Malaysia &amp; Brunei 2026</sub></p>
 
 ---
 
