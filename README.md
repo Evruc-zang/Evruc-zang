@@ -15,7 +15,10 @@
 ## 🌍 Travel Footprints
 
 <p align="center">
-  <img src="assets/travel-footprints-stats.svg" width="100%" alt="A dark world map on the Natural Earth projection with six countries and regions lit up, annotated with 6 countries or regions and 18.3% of the world lit up.">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/travel-footprints-spin.webp" type="image/webp">
+    <img src="assets/travel-footprints-stats.svg" width="100%" alt="A dark world map on the Natural Earth projection slowly rotating, with six countries and regions lit up, annotated with 6 countries or regions and 18.3% of the world lit up.">
+  </picture>
 </p>
 
 <p align="center"><sub>Updated in December 2026</sub></p>
