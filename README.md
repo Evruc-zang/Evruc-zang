@@ -4,7 +4,9 @@
 
 **Statistical Genetics · Quantitative Biology**
 
-*Travel Blogger · Unadmitted Architecture Aspirant*
+**Travel Blogger · Unadmitted Architecture Aspirant**
+
+*“There are 360 degrees, so why stick to one?”* — Zaha Hadid
 
 </div>
 
