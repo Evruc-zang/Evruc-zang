@@ -27,7 +27,9 @@
 
 ## 👤 About Me
 
-I will soon join the Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, to pursue my PhD in Computational Biology. My research focuses on Statistical Genetics and Quantitative Biology. I aim to harness AI and mathematical frameworks to decipher biological mechanisms.
+I will soon join the Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, to pursue my PhD in Computational Biology.
+
+My research focuses on Statistical Genetics and Quantitative Biology. I aim to harness AI and mathematical frameworks to decipher biological mechanisms.
 
 Beyond research, I am a travel enthusiast fascinated by iconic architecture across the globe. Feel free to explore my [Travel Diary 🔗](https://evruc-zang.github.io/travel-diary/personal/) if you share the same passion.
 
