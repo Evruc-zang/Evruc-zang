@@ -16,8 +16,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/travel-footprints-spin-eastward.webp" type="image/webp">
-    <img src="assets/travel-footprints-stats.svg" width="100%" alt="A dark world map on the Natural Earth projection slowly rotating, with six countries and regions lit up, annotated with 6 countries or regions and 18.3% of the world lit up.">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/travel-footprints-spin-eastward-v2.webp" type="image/webp">
+    <img src="assets/travel-footprints-stats-v2.svg" width="100%" alt="A dark world map on the Natural Earth projection slowly rotating, with six countries and regions lit up, annotated with 6 countries or regions and 18.3% of the world lit up.">
   </picture>
 </p>
 
