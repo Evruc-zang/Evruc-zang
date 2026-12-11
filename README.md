@@ -1,0 +1,68 @@
+<div align="center">
+
+# Hi, I'm Ziming Zang 👋
+
+**Travel journal keeper · Occasional LaTeX user**
+
+*Mapping places, keeping memories.*
+
+<code>Travel &nbsp;·&nbsp; Code &nbsp;·&nbsp; Notes</code>
+
+</div>
+
+---
+
+## 🌍 Travel Footprints
+
+<p align="center">
+  <img src="assets/travel-map.svg" width="100%" alt="A dark world map on the Natural Earth projection. China is lit as home; Thailand 2016, Russia 2024, and Singapore, Malaysia and Brunei 2026 are also lit.">
+</p>
+
+<p align="center"><sub>China is home · Thailand 2016 · Russia 2024 · Singapore, Malaysia &amp; Brunei 2026</sub></p>
+
+---
+
+## 👤 About Me
+
+<!-- About Me content will be added here. -->
+
+---
+
+## 🚀 Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Evruc-zang/travel-diary">travel-diary</a></h3>
+      <p>A static travel diary: photos and videos on the left, notes on the right, every city filed under its month.</p>
+      <p><a href="https://evruc-zang.github.io/travel-diary/"><b>Open the diary →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Evruc-zang/latex-resume-template">latex-resume-template</a></h3>
+      <p>A clean, single-column academic English CV template built with XeLaTeX.</p>
+      <p><a href="https://github.com/Evruc-zang/latex-resume-template"><b>View the template →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Evruc-zang/Evruc-zang.github.io">Evruc-zang.github.io</a></h3>
+      <p>My academic homepage — education, research, publications, awards and CV.</p>
+      <p><a href="https://evruc-zang.github.io/"><b>Visit the site →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>More on GitHub</h3>
+      <p>More repositories and small experiments live on my GitHub profile.</p>
+      <p><a href="https://github.com/Evruc-zang?tab=repositories"><b>Browse repositories →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
+  <a href="https://evruc-zang.github.io/">Website</a> ·
+  <a href="https://github.com/Evruc-zang">GitHub</a> ·
+  <a href="mailto:zangzm2005@163.com">Email</a>
+</p>
+
+<p align="center"><sub>Thanks for stopping by — the map keeps growing.</sub></p>
